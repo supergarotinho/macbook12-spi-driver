@@ -24,7 +24,7 @@ jobs:
     - name: Download kernel source
       run: |
         KVER=${{ matrix.kernel }}
-        URL="https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-${KVER}.tar.xz"
+        URL="https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-${KVER}.tar.xz"
         echo "Downloading $URL"
         wget -q "$URL" -O linux.tar.xz
         tar -xf linux.tar.xz
